@@ -1,0 +1,14 @@
+Add system's font directory
+  fontman add-font-dir <font-dir>
+  fontman del-font-dir <font-dir>
+
+Add new font to system's font directory
+  fontman add-font <font-dir>
+  fontman del-font <font-dir>
+
+Show fonts in system's font directory
+  fontman show-fonts <font-family-name>
+
+Show help
+  fontman help
+
